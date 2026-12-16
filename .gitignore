@@ -1,0 +1,18 @@
+# 빌드 결과
+build/
+code/zybo/out/
+code/zybo/build_vivado/
+code/zybo/logs/
+.Xil/
+*.o
+*.d
+*.map
+
+# PC 도구 실행 중 생기는 파일
+__pycache__/
+*.pyc
+code/pc_tools/logs/
+code/pc_tools/photos/
+code/pc_tools/dashboard_port.txt
+code/pc_tools/tuning/
+code/pc_tools/dataset/
